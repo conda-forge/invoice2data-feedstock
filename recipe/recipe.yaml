@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.2.0"
+  version: "1.2.1"
 
 package:
   name: invoice2data
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/i/invoice2data/invoice2data-${{ version }}.tar.gz
-  sha256: e77684101d9cc1c1ba20d1284ce9b61192ec33ca98e94c1f2cd0f5545942d5f1
+  sha256: 40e94ec0354d76b68d2c3d1d411e0da5b1706f7fdab7dd9fbd1a2425e065736b
 
 build:
   # Pure-Python: invoice2data's mypyc compilation is opt-in
